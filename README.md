@@ -16,7 +16,7 @@ The platform a high-volume Atlanta real estate team runs on every day. I built i
 Led the technical side of moving about 80,000 leads to a new CRM in a hard cutover, built so no lead got an accidental text or email.
 
 ### What I work with
-Next.js · React · React Native · Node.js · PostgreSQL · Supabase · AWS · C++ · Tauri
+Next.js · React · React Native · Node.js · PostgreSQL · Supabase · AWS · C++ · Tauri · Javascript · Typescript
 
 ### Off the keyboard
 Playing guitar, playing soccer with friends, finding a new restaurant or concert around Atlanta, or planning the next trip, often down to Miami to see family.

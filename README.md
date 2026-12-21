@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Aidan 👋
 
-<!--
-**aidan-villacampa/aidan-villacampa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Miami-born and Atlanta-based for the last 10 years. I'm studying Electrical Engineering at Kennesaw State while working full time.
 
-Here are some ideas to get you started:
+I've been building things since I was 12, starting with hand-written C++ firmware for 3D printers, then hardware projects and home servers. In high school that turned into a manufacturing consultancy I ran for four years. After a stint in car sales, I'm now building software that real businesses use every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm building
+
+**Tap2Fuel** · [tap2fuel.app](https://tap2fuel.app)\
+Selling cars, I watched shared fuel cards turn into a monthly guessing game. Tap2Fuel fixes that: a driver scans the vehicle's VIN, the team card unlocks for 30 seconds, and every fill lands on a dashboard tied to a driver and a car. I built the mobile app, the dashboard, and the site solo.
+
+**Orbit** · internal platform at Justin Landis Group\
+The platform a high-volume Atlanta real estate team runs on every day. I built its desktop and mobile UI, lead router, hosting, database, and APIs. *(Private)*
+
+**Sierra → Follow Up Boss migration**\
+Led the technical side of moving about 80,000 leads to a new CRM in a hard cutover, built so no lead got an accidental text or email.
+
+### What I work with
+Next.js · React · React Native · Node.js · PostgreSQL · Supabase · AWS · C++ · Tauri
+
+### Off the keyboard
+Playing guitar, playing soccer with friends, finding a new restaurant or concert around Atlanta, or planning the next trip, often down to Miami to see family.
+
+📫 [LinkedIn](https://www.linkedin.com/in/aidanvillacampa)

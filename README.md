@@ -12,8 +12,8 @@ Selling cars, I watched shared fuel cards turn into a monthly guessing game. Tap
 **Orbit** · internal platform at Justin Landis Group\
 The platform a high-volume Atlanta real estate team runs on every day. I built its desktop and mobile UI, lead router, hosting, database, and APIs. *(Private)*
 
-**Sierra → Follow Up Boss migration**\
-Led the technical side of moving about 80,000 leads to a new CRM in a hard cutover, built so no lead got an accidental text or email.
+**QuickTix** · [GitHub](https://github.com/aidan-villacampa/quicktix) · [npm](https://www.npmjs.com/package/quicktix)\
+An open-source TypeScript library that turns user problems into developer tickets, with each user's recent activity (errors, failed requests, clicks, page changes) attached so you can see exactly what led up to it. Headless, zero runtime dependencies, and it stores everything in your own database through adapters for Postgres, MySQL, Supabase, Prisma, Drizzle and MongoDB.
 
 ### What I work with
 Next.js · React · React Native · Node.js · PostgreSQL · Supabase · AWS · C++ · Tauri · Javascript · Typescript
